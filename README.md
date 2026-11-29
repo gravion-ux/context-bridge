@@ -143,7 +143,7 @@ rendering and redaction behaviour.
 ## Development
 
 ```bash
-npm test        # runs the Node.js built-in test runner (66 tests)
+npm test        # runs the Node.js built-in test runner (67 tests)
 npm run check   # syntax-checks every JavaScript file in the repository
 npm run package # builds a VSIX with @vscode/vsce
 ```
