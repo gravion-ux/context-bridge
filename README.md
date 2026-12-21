@@ -48,7 +48,7 @@ before sharing it.
 
 ```bash
 npm run package
-code --install-extension gravion-context-bridge-0.1.0.vsix
+code --install-extension gravion-context-bridge-0.1.1.vsix
 ```
 
 ### From source

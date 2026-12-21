@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-21
+
 Security and reliability fixes from the audit in [docs/SECURITY_AUDIT.md](docs/SECURITY_AUDIT.md).
 Thirteen defects were confirmed against commit `8bd9b86` and fixed. The test suite grew from 12
 to 66 tests; every defect proof fails against the pre-fix tree and passes against this one.
